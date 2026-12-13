@@ -52,7 +52,7 @@
   },
   "homepage": "https://github.com/turkerdev/fastify-type-provider-zod",
   "dependencies": {
-    "@fastify/error": "^4.2.0"
+    "@fastify/error": "^5.0.0"
   },
   "peerDependencies": {
     "@fastify/swagger": ">=9.5.1",
